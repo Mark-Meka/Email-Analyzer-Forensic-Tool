@@ -1,0 +1,91 @@
+================================================================================
+ EMAIL FORENSIC ANALYSIS REPORT
+================================================================================
+
+Report Generated: 2025-12-22 20:35:45
+Analysis Tool: Email Forensics Analyzer v1.0
+
+--------------------------------------------------------------------------------
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+
+Total Emails Analyzed: 6
+Overall Risk Level: Safe
+Suspicious Indicators: 0
+
+--------------------------------------------------------------------------------
+EMAIL DETAILS
+--------------------------------------------------------------------------------
+
+From: John Doe <john.doe@example.com>
+From Address: john.doe@example.com
+From Domain: example.com
+To: mary.smith@company.com
+Subject: Project Update - Q4 Report
+Date: Thu, 21 Dec 2025 10:30:00 +0000
+Message-ID: <abc123@example.com>
+Return-Path: <john.doe@example.com>
+
+--------------------------------------------------------------------------------
+HEADER ANALYSIS
+--------------------------------------------------------------------------------
+
+Authentication Results:
+  SPF: pass
+  DKIM: pass
+  DMARC: pass
+
+
+--------------------------------------------------------------------------------
+SPOOFING & PHISHING ANALYSIS
+--------------------------------------------------------------------------------
+
+Risk Level: Safe
+Suspicion Score: 0
+Is Suspicious: No
+Indicators Found: 0
+
+No spoofing indicators detected.
+
+--------------------------------------------------------------------------------
+ATTACHMENT ANALYSIS
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+COMMUNICATION RELATIONSHIP ANALYSIS
+--------------------------------------------------------------------------------
+
+Total Unique Participants: 12
+
+Top Email Senders:
+  1. john.doe@example.com: 1 emails
+  2. spammer@suspicious-domain.tk: 1 emails
+  3. support@bank.com: 1 emails
+  4. attacker@evil123.com: 1 emails
+  5. news@marketing.com: 1 emails
+
+Top Email Receivers:
+  1. mary.smith@company.com: 1 emails
+  2. victim@company.com: 1 emails
+  3. customer@email.com: 1 emails
+  4. accountant@company.com: 1 emails
+  5. subscriber@email.com: 1 emails
+
+Most Active Communication Pairs:
+  1. john.doe@example.com → mary.smith@company.com: 1 emails
+  2. spammer@suspicious-domain.tk → victim@company.com: 1 emails
+  3. support@bank.com → customer@email.com: 1 emails
+  4. attacker@evil123.com → accountant@company.com: 1 emails
+  5. news@marketing.com → subscriber@email.com: 1 emails
+
+--------------------------------------------------------------------------------
+RECOMMENDATIONS
+--------------------------------------------------------------------------------
+
+✓ No immediate security concerns detected.
+  However, always exercise caution with unexpected emails.
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "generated": "2025-12-22T20:35:45.404152",
+    "tool": "Email Forensics Analyzer",
+    "version": "1.0"
+  },
+  "analysis": {
+    "total_emails": 6,
+    "header_analysis": {
+      "basic_info": {
+        "from": "John Doe <john.doe@example.com>",
+        "from_address": "john.doe@example.com",
+        "from_domain": "example.com",
+        "to": "mary.smith@company.com",
+        "to_address": "mary.smith@company.com",
+        "to_domain": "company.com",
+        "subject": "Project Update - Q4 Report",
+        "cc": "",
+        "bcc": "",
+        "reply_to": "",
+        "return_path": "<john.doe@example.com>"
+      },
+      "authentication": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "raw_authentication_results": [
+          "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com"
+        ]
+      },
+      "ip_addresses": [],
+      "message_route": [],
+      "timestamps": {
+        "date_header": "Thu, 21 Dec 2025 10:30:00 +0000",
+        "parsed_date": "2025-12-21 10:30:00",
+        "timestamp": "2025-12-21 10:30:00+00:00"
+      },
+      "message_id": "<abc123@example.com>",
+      "all_headers": {
+        "From": "John Doe <john.doe@example.com>",
+        "To": "mary.smith@company.com",
+        "Subject": "Project Update - Q4 Report",
+        "Date": "Thu, 21 Dec 2025 10:30:00 +0000",
+        "Message-ID": "<abc123@example.com>",
+        "Return-Path": "<john.doe@example.com>",
+        "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com",
+        "Content-Type": "text/plain; charset=\"utf-8\""
+      }
+    },
+    "spoofing_results": {
+      "is_suspicious": false,
+      "suspicion_score": 0,
+      "risk_level": "Safe",
+      "indicators": [],
+      "total_indicators": 0
+    },
+    "relationship_analysis": {
+      "total_participants": 12,
+      "relationships": {
+        "john.doe@example.com": {
+          "mary.smith@company.com": 1
+        },
+        "spammer@suspicious-domain.tk": {
+          "victim@company.com": 1
+        },
+        "support@bank.com": {
+          "customer@email.com": 1
+        },
+        "attacker@evil123.com": {
+          "accountant@company.com": 1
+        },
+        "news@marketing.com": {
+          "subscriber@email.com": 1
+        },
+        "alice.johnson@work.com": {
+          "bob.white@work.com": 1
+        }
+      },
+      "participant_stats": {
+        "john.doe@example.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "mary.smith@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "spammer@suspicious-domain.tk": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "victim@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "support@bank.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "customer@email.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "attacker@evil123.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "accountant@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "news@marketing.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "subscriber@email.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "alice.johnson@work.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "bob.white@work.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        }
+      },
+      "top_senders": [
+        [
+          "john.doe@example.com",
+          1
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          1
+        ],
+        [
+          "support@bank.com",
+          1
+        ],
+        [
+          "attacker@evil123.com",
+          1
+        ],
+        [
+          "news@marketing.com",
+          1
+        ],
+        [
+          "alice.johnson@work.com",
+          1
+        ],
+        [
+          "mary.smith@company.com",
+          0
+        ],
+        [
+          "victim@company.com",
+          0
+        ],
+        [
+          "customer@email.com",
+          0
+        ],
+        [
+          "accountant@company.com",
+          0
+        ]
+      ],
+      "top_receivers": [
+        [
+          "mary.smith@company.com",
+          1
+        ],
+        [
+          "victim@company.com",
+          1
+        ],
+        [
+          "customer@email.com",
+          1
+        ],
+        [
+          "accountant@company.com",
+          1
+        ],
+        [
+          "subscriber@email.com",
+          1
+        ],
+        [
+          "bob.white@work.com",
+          1
+        ],
+        [
+          "john.doe@example.com",
+          0
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          0
+        ],
+        [
+          "support@bank.com",
+          0
+        ],
+        [
+          "attacker@evil123.com",
+          0
+        ]
+      ],
+      "most_active_pairs": [
+        [
+          "john.doe@example.com",
+          "mary.smith@company.com",
+          1
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          "victim@company.com",
+          1
+        ],
+        [
+          "support@bank.com",
+          "customer@email.com",
+          1
+        ],
+        [
+          "attacker@evil123.com",
+          "accountant@company.com",
+          1
+        ],
+        [
+          "news@marketing.com",
+          "subscriber@email.com",
+          1
+        ],
+        [
+          "alice.johnson@work.com",
+          "bob.white@work.com",
+          1
+        ]
+      ],
+      "timeline": [
+        {
+          "from": "john.doe@example.com",
+          "to": [
+            "mary.smith@company.com"
+          ],
+          "subject": "Project Update - Q4 Report",
+          "timestamp": "2025-12-21 10:30:00+00:00",
+          "date_str": "Thu, 21 Dec 2025 10:30:00 +0000"
+        },
+        {
+          "from": "spammer@suspicious-domain.tk",
+          "to": [
+            "victim@company.com"
+          ],
+          "subject": "URGENT: Verify Your Account Immediately!",
+          "timestamp": "2025-12-22 08:15:00+00:00",
+          "date_str": "Fri, 22 Dec 2025 08:15:00 +0000"
+        },
+        {
+          "from": "support@bank.com",
+          "to": [
+            "customer@email.com"
+          ],
+          "subject": "Your Monthly Statement is Ready",
+          "timestamp": "2025-12-22 14:20:00+00:00",
+          "date_str": "Fri, 22 Dec 2025 14:20:00 +0000"
+        },
+        {
+          "from": "attacker@evil123.com",
+          "to": [
+            "accountant@company.com"
+          ],
+          "subject": "URGENT Wire Transfer Needed",
+          "timestamp": "2025-12-23 09:45:00+00:00",
+          "date_str": "Sat, 23 Dec 2025 09:45:00 +0000"
+        },
+        {
+          "from": "news@marketing.com",
+          "to": [
+            "subscriber@email.com"
+          ],
+          "subject": "Holiday Sale - 50% Off Everything!",
+          "timestamp": "2025-12-24 11:00:00+00:00",
+          "date_str": "Sun, 24 Dec 2025 11:00:00 +0000"
+        },
+        {
+          "from": "alice.johnson@work.com",
+          "to": [
+            "bob.white@work.com"
+          ],
+          "subject": "Meeting Notes - Project Planning",
+          "timestamp": "2025-12-25 13:30:00+00:00",
+          "date_str": "Mon, 25 Dec 2025 13:30:00 +0000"
+        }
+      ]
+    }
+  }
+}

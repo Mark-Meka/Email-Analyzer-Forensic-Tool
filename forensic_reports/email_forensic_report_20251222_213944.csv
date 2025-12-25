@@ -1,0 +1,8 @@
+Category,Field,Value
+Email,From,john.doe@example.com
+Email,To,mary.smith@company.com
+Email,Subject,Project Update - Q4 Report
+Email,Date,"Thu, 21 Dec 2025 10:30:00 +0000"
+Security,Risk Level,Safe
+Security,Suspicion Score,0
+Security,Indicators Found,0

@@ -1,0 +1,688 @@
+{
+  "metadata": {
+    "generated": "2025-12-22T20:37:09.819888",
+    "tool": "Email Forensics Analyzer",
+    "version": "1.0"
+  },
+  "analysis": {
+    "total_emails": 6,
+    "header_analyses": [
+      {
+        "basic_info": {
+          "from": "John Doe <john.doe@example.com>",
+          "from_address": "john.doe@example.com",
+          "from_domain": "example.com",
+          "to": "mary.smith@company.com",
+          "to_address": "mary.smith@company.com",
+          "to_domain": "company.com",
+          "subject": "Project Update - Q4 Report",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<john.doe@example.com>"
+        },
+        "authentication": {
+          "spf": "pass",
+          "dkim": "pass",
+          "dmarc": "pass",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com"
+          ]
+        },
+        "ip_addresses": [],
+        "message_route": [],
+        "timestamps": {
+          "date_header": "Thu, 21 Dec 2025 10:30:00 +0000",
+          "parsed_date": "2025-12-21 10:30:00",
+          "timestamp": "2025-12-21 10:30:00+00:00"
+        },
+        "message_id": "<abc123@example.com>",
+        "all_headers": {
+          "From": "John Doe <john.doe@example.com>",
+          "To": "mary.smith@company.com",
+          "Subject": "Project Update - Q4 Report",
+          "Date": "Thu, 21 Dec 2025 10:30:00 +0000",
+          "Message-ID": "<abc123@example.com>",
+          "Return-Path": "<john.doe@example.com>",
+          "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      },
+      {
+        "basic_info": {
+          "from": "\"admin@paypal.com\" <spammer@suspicious-domain.tk>",
+          "from_address": "spammer@suspicious-domain.tk",
+          "from_domain": "suspicious-domain.tk",
+          "to": "victim@company.com",
+          "to_address": "victim@company.com",
+          "to_domain": "company.com",
+          "subject": "URGENT: Verify Your Account Immediately!",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<bounce@suspicious-domain.tk>"
+        },
+        "authentication": {
+          "spf": "fail",
+          "dkim": "fail",
+          "dmarc": "fail",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=fail smtp.mailfrom=suspicious-domain.tk;\n       dkim=fail header.i=@suspicious-domain.tk;\n       dmarc=fail header.from=suspicious-domain.tk"
+          ]
+        },
+        "ip_addresses": [],
+        "message_route": [],
+        "timestamps": {
+          "date_header": "Fri, 22 Dec 2025 08:15:00 +0000",
+          "parsed_date": "2025-12-22 08:15:00",
+          "timestamp": "2025-12-22 08:15:00+00:00"
+        },
+        "message_id": "<xyz789@suspicious-domain.tk>",
+        "all_headers": {
+          "From": "\"admin@paypal.com\" <spammer@suspicious-domain.tk>",
+          "To": "victim@company.com",
+          "Subject": "URGENT: Verify Your Account Immediately!",
+          "Date": "Fri, 22 Dec 2025 08:15:00 +0000",
+          "Message-ID": "<xyz789@suspicious-domain.tk>",
+          "Return-Path": "<bounce@suspicious-domain.tk>",
+          "Authentication-Results": "mx.google.com;\n       spf=fail smtp.mailfrom=suspicious-domain.tk;\n       dkim=fail header.i=@suspicious-domain.tk;\n       dmarc=fail header.from=suspicious-domain.tk",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      },
+      {
+        "basic_info": {
+          "from": "Customer Service <support@bank.com>",
+          "from_address": "support@bank.com",
+          "from_domain": "bank.com",
+          "to": "customer@email.com",
+          "to_address": "customer@email.com",
+          "to_domain": "email.com",
+          "subject": "Your Monthly Statement is Ready",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<support@bank.com>"
+        },
+        "authentication": {
+          "spf": "pass",
+          "dkim": "pass",
+          "dmarc": "pass",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=pass smtp.mailfrom=bank.com;\n       dkim=pass header.i=@bank.com;\n       dmarc=pass header.from=bank.com"
+          ]
+        },
+        "ip_addresses": [],
+        "message_route": [],
+        "timestamps": {
+          "date_header": "Fri, 22 Dec 2025 14:20:00 +0000",
+          "parsed_date": "2025-12-22 14:20:00",
+          "timestamp": "2025-12-22 14:20:00+00:00"
+        },
+        "message_id": "<statement456@bank.com>",
+        "all_headers": {
+          "From": "Customer Service <support@bank.com>",
+          "To": "customer@email.com",
+          "Subject": "Your Monthly Statement is Ready",
+          "Date": "Fri, 22 Dec 2025 14:20:00 +0000",
+          "Message-ID": "<statement456@bank.com>",
+          "Return-Path": "<support@bank.com>",
+          "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=bank.com;\n       dkim=pass header.i=@bank.com;\n       dmarc=pass header.from=bank.com",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      },
+      {
+        "basic_info": {
+          "from": "\"ceo@company.com\" <attacker@evil123.com>",
+          "from_address": "attacker@evil123.com",
+          "from_domain": "evil123.com",
+          "to": "accountant@company.com",
+          "to_address": "accountant@company.com",
+          "to_domain": "company.com",
+          "subject": "URGENT Wire Transfer Needed",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<attacker@evil123.com>"
+        },
+        "authentication": {
+          "spf": "fail",
+          "dkim": "none",
+          "dmarc": "fail",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=fail smtp.mailfrom=evil123.com;\n       dkim=none;\n       dmarc=fail header.from=company.com"
+          ]
+        },
+        "ip_addresses": [
+          "192.168.1.100",
+          "45.67.89.123"
+        ],
+        "message_route": [
+          "from [192.168.1.100] (unknown [45.67.89.123])"
+        ],
+        "timestamps": {
+          "date_header": "Sat, 23 Dec 2025 09:45:00 +0000",
+          "parsed_date": "2025-12-23 09:45:00",
+          "timestamp": "2025-12-23 09:45:00+00:00"
+        },
+        "message_id": "<urgent999@evil123.com>",
+        "all_headers": {
+          "From": "\"ceo@company.com\" <attacker@evil123.com>",
+          "To": "accountant@company.com",
+          "Subject": "URGENT Wire Transfer Needed",
+          "Date": "Sat, 23 Dec 2025 09:45:00 +0000",
+          "Message-ID": "<urgent999@evil123.com>",
+          "Return-Path": "<attacker@evil123.com>",
+          "Received": "from [192.168.1.100] (unknown [45.67.89.123])",
+          "Authentication-Results": "mx.google.com;\n       spf=fail smtp.mailfrom=evil123.com;\n       dkim=none;\n       dmarc=fail header.from=company.com",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      },
+      {
+        "basic_info": {
+          "from": "Marketing Team <news@marketing.com>",
+          "from_address": "news@marketing.com",
+          "from_domain": "marketing.com",
+          "to": "subscriber@email.com",
+          "to_address": "subscriber@email.com",
+          "to_domain": "email.com",
+          "subject": "Holiday Sale - 50% Off Everything!",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<news@marketing.com>"
+        },
+        "authentication": {
+          "spf": "pass",
+          "dkim": "pass",
+          "dmarc": "pass",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=pass smtp.mailfrom=marketing.com;\n       dkim=pass header.i=@marketing.com;\n       dmarc=pass header.from=marketing.com"
+          ]
+        },
+        "ip_addresses": [],
+        "message_route": [],
+        "timestamps": {
+          "date_header": "Sun, 24 Dec 2025 11:00:00 +0000",
+          "parsed_date": "2025-12-24 11:00:00",
+          "timestamp": "2025-12-24 11:00:00+00:00"
+        },
+        "message_id": "<holiday2025@marketing.com>",
+        "all_headers": {
+          "From": "Marketing Team <news@marketing.com>",
+          "To": "subscriber@email.com",
+          "Subject": "Holiday Sale - 50% Off Everything!",
+          "Date": "Sun, 24 Dec 2025 11:00:00 +0000",
+          "Message-ID": "<holiday2025@marketing.com>",
+          "Return-Path": "<news@marketing.com>",
+          "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=marketing.com;\n       dkim=pass header.i=@marketing.com;\n       dmarc=pass header.from=marketing.com",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      },
+      {
+        "basic_info": {
+          "from": "Alice Johnson <alice.johnson@work.com>",
+          "from_address": "alice.johnson@work.com",
+          "from_domain": "work.com",
+          "to": "bob.white@work.com",
+          "to_address": "bob.white@work.com",
+          "to_domain": "work.com",
+          "subject": "Meeting Notes - Project Planning",
+          "cc": "",
+          "bcc": "",
+          "reply_to": "",
+          "return_path": "<alice.johnson@work.com>"
+        },
+        "authentication": {
+          "spf": "pass",
+          "dkim": "pass",
+          "dmarc": "pass",
+          "raw_authentication_results": [
+            "mx.google.com;\n       spf=pass smtp.mailfrom=work.com;\n       dkim=pass header.i=@work.com;\n       dmarc=pass header.from=work.com"
+          ]
+        },
+        "ip_addresses": [],
+        "message_route": [],
+        "timestamps": {
+          "date_header": "Mon, 25 Dec 2025 13:30:00 +0000",
+          "parsed_date": "2025-12-25 13:30:00",
+          "timestamp": "2025-12-25 13:30:00+00:00"
+        },
+        "message_id": "<notes123@work.com>",
+        "all_headers": {
+          "From": "Alice Johnson <alice.johnson@work.com>",
+          "To": "bob.white@work.com",
+          "Subject": "Meeting Notes - Project Planning",
+          "Date": "Mon, 25 Dec 2025 13:30:00 +0000",
+          "Message-ID": "<notes123@work.com>",
+          "Return-Path": "<alice.johnson@work.com>",
+          "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=work.com;\n       dkim=pass header.i=@work.com;\n       dmarc=pass header.from=work.com",
+          "Content-Type": "text/plain; charset=\"utf-8\""
+        }
+      }
+    ],
+    "spoofing_results_list": [
+      {
+        "is_suspicious": false,
+        "suspicion_score": 0,
+        "risk_level": "Safe",
+        "indicators": [],
+        "total_indicators": 0
+      },
+      {
+        "is_suspicious": true,
+        "suspicion_score": 25,
+        "risk_level": "Critical",
+        "indicators": [
+          {
+            "type": "Authentication Failure",
+            "severity": "High",
+            "description": "SPF check failed: fail",
+            "details": "Sender Policy Framework validation failed"
+          },
+          {
+            "type": "Authentication Failure",
+            "severity": "High",
+            "description": "DKIM check failed: fail",
+            "details": "DomainKeys Identified Mail validation failed"
+          },
+          {
+            "type": "Authentication Failure",
+            "severity": "High",
+            "description": "DMARC check failed: fail",
+            "details": "Domain-based Message Authentication failed"
+          },
+          {
+            "type": "Display Name Spoofing",
+            "severity": "High",
+            "description": "Display name contains different email address",
+            "details": "Display: admin@paypal.com, Actual: spammer@suspicious-domain.tk"
+          },
+          {
+            "type": "Suspicious Domain",
+            "severity": "Medium",
+            "description": "Domain has suspicious pattern: suspicious-domain.tk",
+            "details": "Pattern matched: \\.tk$"
+          },
+          {
+            "type": "Phishing Keywords",
+            "severity": "Medium",
+            "description": "Found 4 phishing keyword(s)",
+            "details": "Keywords: verify your account, unusual activity, click here immediately..."
+          },
+          {
+            "type": "Urgency Tactics",
+            "severity": "Low",
+            "description": "Email uses urgency/pressure tactics",
+            "details": "Found 4 urgent pattern(s)"
+          }
+        ],
+        "total_indicators": 7
+      },
+      {
+        "is_suspicious": false,
+        "suspicion_score": 0,
+        "risk_level": "Safe",
+        "indicators": [],
+        "total_indicators": 0
+      },
+      {
+        "is_suspicious": true,
+        "suspicion_score": 12,
+        "risk_level": "High",
+        "indicators": [
+          {
+            "type": "Authentication Failure",
+            "severity": "High",
+            "description": "SPF check failed: fail",
+            "details": "Sender Policy Framework validation failed"
+          },
+          {
+            "type": "Authentication Failure",
+            "severity": "High",
+            "description": "DMARC check failed: fail",
+            "details": "Domain-based Message Authentication failed"
+          },
+          {
+            "type": "Display Name Spoofing",
+            "severity": "High",
+            "description": "Display name contains different email address",
+            "details": "Display: ceo@company.com, Actual: attacker@evil123.com"
+          },
+          {
+            "type": "Urgency Tactics",
+            "severity": "Low",
+            "description": "Email uses urgency/pressure tactics",
+            "details": "Found 2 urgent pattern(s)"
+          }
+        ],
+        "total_indicators": 4
+      },
+      {
+        "is_suspicious": true,
+        "suspicion_score": 1,
+        "risk_level": "Low",
+        "indicators": [
+          {
+            "type": "Urgency Tactics",
+            "severity": "Low",
+            "description": "Email uses urgency/pressure tactics",
+            "details": "Found 1 urgent pattern(s)"
+          }
+        ],
+        "total_indicators": 1
+      },
+      {
+        "is_suspicious": false,
+        "suspicion_score": 0,
+        "risk_level": "Safe",
+        "indicators": [],
+        "total_indicators": 0
+      }
+    ],
+    "relationship_analysis": {
+      "total_participants": 12,
+      "relationships": {
+        "john.doe@example.com": {
+          "mary.smith@company.com": 1
+        },
+        "spammer@suspicious-domain.tk": {
+          "victim@company.com": 1
+        },
+        "support@bank.com": {
+          "customer@email.com": 1
+        },
+        "attacker@evil123.com": {
+          "accountant@company.com": 1
+        },
+        "news@marketing.com": {
+          "subscriber@email.com": 1
+        },
+        "alice.johnson@work.com": {
+          "bob.white@work.com": 1
+        }
+      },
+      "participant_stats": {
+        "john.doe@example.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "mary.smith@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "spammer@suspicious-domain.tk": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "victim@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "support@bank.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "customer@email.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "attacker@evil123.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "accountant@company.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "news@marketing.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "subscriber@email.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        },
+        "alice.johnson@work.com": {
+          "emails_sent": 1,
+          "emails_received": 0,
+          "total_activity": 1
+        },
+        "bob.white@work.com": {
+          "emails_sent": 0,
+          "emails_received": 1,
+          "total_activity": 1
+        }
+      },
+      "top_senders": [
+        [
+          "john.doe@example.com",
+          1
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          1
+        ],
+        [
+          "support@bank.com",
+          1
+        ],
+        [
+          "attacker@evil123.com",
+          1
+        ],
+        [
+          "news@marketing.com",
+          1
+        ],
+        [
+          "alice.johnson@work.com",
+          1
+        ],
+        [
+          "mary.smith@company.com",
+          0
+        ],
+        [
+          "victim@company.com",
+          0
+        ],
+        [
+          "customer@email.com",
+          0
+        ],
+        [
+          "accountant@company.com",
+          0
+        ]
+      ],
+      "top_receivers": [
+        [
+          "mary.smith@company.com",
+          1
+        ],
+        [
+          "victim@company.com",
+          1
+        ],
+        [
+          "customer@email.com",
+          1
+        ],
+        [
+          "accountant@company.com",
+          1
+        ],
+        [
+          "subscriber@email.com",
+          1
+        ],
+        [
+          "bob.white@work.com",
+          1
+        ],
+        [
+          "john.doe@example.com",
+          0
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          0
+        ],
+        [
+          "support@bank.com",
+          0
+        ],
+        [
+          "attacker@evil123.com",
+          0
+        ]
+      ],
+      "most_active_pairs": [
+        [
+          "john.doe@example.com",
+          "mary.smith@company.com",
+          1
+        ],
+        [
+          "spammer@suspicious-domain.tk",
+          "victim@company.com",
+          1
+        ],
+        [
+          "support@bank.com",
+          "customer@email.com",
+          1
+        ],
+        [
+          "attacker@evil123.com",
+          "accountant@company.com",
+          1
+        ],
+        [
+          "news@marketing.com",
+          "subscriber@email.com",
+          1
+        ],
+        [
+          "alice.johnson@work.com",
+          "bob.white@work.com",
+          1
+        ]
+      ],
+      "timeline": [
+        {
+          "from": "john.doe@example.com",
+          "to": [
+            "mary.smith@company.com"
+          ],
+          "subject": "Project Update - Q4 Report",
+          "timestamp": "2025-12-21 10:30:00+00:00",
+          "date_str": "Thu, 21 Dec 2025 10:30:00 +0000"
+        },
+        {
+          "from": "spammer@suspicious-domain.tk",
+          "to": [
+            "victim@company.com"
+          ],
+          "subject": "URGENT: Verify Your Account Immediately!",
+          "timestamp": "2025-12-22 08:15:00+00:00",
+          "date_str": "Fri, 22 Dec 2025 08:15:00 +0000"
+        },
+        {
+          "from": "support@bank.com",
+          "to": [
+            "customer@email.com"
+          ],
+          "subject": "Your Monthly Statement is Ready",
+          "timestamp": "2025-12-22 14:20:00+00:00",
+          "date_str": "Fri, 22 Dec 2025 14:20:00 +0000"
+        },
+        {
+          "from": "attacker@evil123.com",
+          "to": [
+            "accountant@company.com"
+          ],
+          "subject": "URGENT Wire Transfer Needed",
+          "timestamp": "2025-12-23 09:45:00+00:00",
+          "date_str": "Sat, 23 Dec 2025 09:45:00 +0000"
+        },
+        {
+          "from": "news@marketing.com",
+          "to": [
+            "subscriber@email.com"
+          ],
+          "subject": "Holiday Sale - 50% Off Everything!",
+          "timestamp": "2025-12-24 11:00:00+00:00",
+          "date_str": "Sun, 24 Dec 2025 11:00:00 +0000"
+        },
+        {
+          "from": "alice.johnson@work.com",
+          "to": [
+            "bob.white@work.com"
+          ],
+          "subject": "Meeting Notes - Project Planning",
+          "timestamp": "2025-12-25 13:30:00+00:00",
+          "date_str": "Mon, 25 Dec 2025 13:30:00 +0000"
+        }
+      ]
+    },
+    "header_analysis": {
+      "basic_info": {
+        "from": "John Doe <john.doe@example.com>",
+        "from_address": "john.doe@example.com",
+        "from_domain": "example.com",
+        "to": "mary.smith@company.com",
+        "to_address": "mary.smith@company.com",
+        "to_domain": "company.com",
+        "subject": "Project Update - Q4 Report",
+        "cc": "",
+        "bcc": "",
+        "reply_to": "",
+        "return_path": "<john.doe@example.com>"
+      },
+      "authentication": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "raw_authentication_results": [
+          "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com"
+        ]
+      },
+      "ip_addresses": [],
+      "message_route": [],
+      "timestamps": {
+        "date_header": "Thu, 21 Dec 2025 10:30:00 +0000",
+        "parsed_date": "2025-12-21 10:30:00",
+        "timestamp": "2025-12-21 10:30:00+00:00"
+      },
+      "message_id": "<abc123@example.com>",
+      "all_headers": {
+        "From": "John Doe <john.doe@example.com>",
+        "To": "mary.smith@company.com",
+        "Subject": "Project Update - Q4 Report",
+        "Date": "Thu, 21 Dec 2025 10:30:00 +0000",
+        "Message-ID": "<abc123@example.com>",
+        "Return-Path": "<john.doe@example.com>",
+        "Authentication-Results": "mx.google.com;\n       spf=pass smtp.mailfrom=example.com;\n       dkim=pass header.i=@example.com;\n       dmarc=pass header.from=example.com",
+        "Content-Type": "text/plain; charset=\"utf-8\""
+      }
+    },
+    "spoofing_results": {
+      "is_suspicious": false,
+      "suspicion_score": 0,
+      "risk_level": "Safe",
+      "indicators": [],
+      "total_indicators": 0
+    }
+  }
+}
